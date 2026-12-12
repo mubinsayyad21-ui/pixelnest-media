@@ -106,3 +106,5 @@ function Stat({ icon: Icon, label, value, note, accent }) { return <div classNam
 function Avatar({ client }) { return <div className={`client-avatar ${client.color || 'violet'}`}>{client.initials}</div>; }
 function Status({ status }) { return <span className={`status-pill ${status.toLowerCase()}`}><i/>{status}</span>; }
 function ClientRows({ clients }) { return <div className="client-rows">{clients.map(c => <div className="client-row" key={c.id}><div className="client-cell"><Avatar client={c}/><div><b>{c.name}</b><small>{c.niche}</small></div></div><div className="client-row-right"><b>{money(c.value)}</b><Status status={c.status}/></div></div>)}</div>; }
+
+export default App;
